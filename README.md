@@ -87,7 +87,6 @@ The result is a single application that reduces guesswork for both parties: cand
 | 🏃 **TypeScript Runner** | tsx (runs `server.ts` directly without a separate compile step) |
 | 🗂️ **State Management** | React Context API (`AppContext`) + `localStorage` for role persistence |
 | 🗄️ **Database (bundled)** | better-sqlite3 (available for persistent storage) |
-| 🔐 **Environment Config** | dotenv |
 | 🧰 **Utilities** | clsx, tailwind-merge |
 
 <br/>
@@ -95,9 +94,3 @@ The result is a single application that reduces guesswork for both parties: cand
 </div>
 
 ---
-
-<div align="center">
-
-Made with ❤️ and powered by **Google Gemini AI**
-
-</div>

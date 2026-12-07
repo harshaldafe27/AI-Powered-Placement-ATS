@@ -27,8 +27,6 @@ Upload your resume, get an instant AI analysis scored across five dimensions, an
 
 ## 📋 Project Description
 
-<br/>
-
 ### 🌐 Introduction
 
 AI Placement Copilot is a **dual-role career intelligence platform** that connects job seekers with the right opportunities using the power of generative AI. Candidates upload or paste their resume, and the application uses **Google Gemini** to parse it, score it across five dimensions — *Fit, Authenticity, Clarity, Impact, and Relevance* — and return a detailed analysis alongside suggested job roles, skill gap identification, and curated learning resources.
